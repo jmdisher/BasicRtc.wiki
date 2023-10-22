@@ -54,7 +54,7 @@ With that information, the data can start to flow between the browsers.
 * **Signalling** - How the peers find and describe each other (using an intermediary)
 * **ICE** - "Interactive Connectivity Establishment" is a protocol for describing possible connection candidates between 2 peers 
 * **SDP** - "Session Description Protocol" is a standard for describing data formats (formats, codecs, etc)
-* **NAT** - "Network Area Translation" is the way that an entire network of machines can appear as one machine to the outside world but still maintain individual network connections and state
+* **NAT** - "Network Address Translation" is the way that an entire network of machines can appear as one machine to the outside world but still maintain individual network connections and state
 * **UPnP** - "Universal Plug and Play" is a network protocol which allows devices on a network to discover each other and establish services
 * **UDP** - "User Datagram Protocol" is a network protocol for sending user-defined packets of data between machines
 * **STUN** - "Session Traversal Utilities for NAT" is a protocol to discover the public address of a machine which may be behind a NAT
